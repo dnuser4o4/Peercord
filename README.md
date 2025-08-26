@@ -35,3 +35,9 @@ Can also be addressed as "Big Node".
 **Servers** will be central point for connecting and storing chat **with authentication**.
 
 **Nodes** just store chat. Should be user hosted for **personal** use.
+
+# License
+
+PeerCord is licensed under the **GNU AGPLv3**.
+
+See the [LICENSE](./LICENSE) file for full details.
