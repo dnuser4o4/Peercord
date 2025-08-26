@@ -1,4 +1,4 @@
-# PeerCord
+# Peercord
 Is a P2P decentralized chat app with Discord-like features for talking with friends.
 
 # Idea
@@ -38,6 +38,6 @@ Can also be addressed as "Big Node".
 
 # License
 
-PeerCord is licensed under the **GNU AGPLv3**.
+Peercord is licensed under the **GNU AGPLv3**.
 
 See the [LICENSE](./LICENSE) file for full details.
